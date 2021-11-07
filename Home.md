@@ -107,10 +107,11 @@ Here, you can read a bunch about our sprint backlogs, and what we've been battli
 **Doing**
 * server
 * player
+* sound
 
 
 **To do**
-* sound
+
 
 ***
 ### 07/11-21
@@ -125,10 +126,11 @@ Here, you can read a bunch about our sprint backlogs, and what we've been battli
 
 
 **Doing**
+* sound
 
 
 **To do**
-* sound
+
 ***
 
 

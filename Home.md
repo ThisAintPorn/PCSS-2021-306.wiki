@@ -7,57 +7,63 @@ Here, you can read a bunch about our sprint backlogs, and what we've been battli
 **Done**
 * window
 
-***
+
 **Doing**
 * server
 * game
 
-***
+
 **To do**
 * player
 * background
 * blocks
 * key listener
+* sound
 
+***
 ### 28/10-21
 **Done**
 * window
 
-***
+
 **Doing**
 * server
 * game
 * block
 
-***
+
 **To do**
 * player
 * background
 * blocks
 * key listener
+* sound
 
+***
 ### 02/11-21
 **Done**
 * window
 
-***
+
 **Doing**
 * server
 * game
 * block
 
-***
+
 **To do**
 * player
 * background
 * key listener
+* sound
 
+***
 ### 03/11-21
 **Done**
 * window
 * key listener
 
-***
+
 **Doing**
 * server
 * game
@@ -65,15 +71,17 @@ Here, you can read a bunch about our sprint backlogs, and what we've been battli
 * player
 * background
 
-***
-**To do**
 
+**To do**
+* sound
+
+***
 ### 04/11-21
 **Done**
 * window
 * key listener
 
-***
+
 **Doing**
 * server
 * game
@@ -81,9 +89,11 @@ Here, you can read a bunch about our sprint backlogs, and what we've been battli
 * player
 * background
 
-***
-**To do**
 
+**To do**
+* sound
+
+***
 ### 06/11-21
 **Done**
 * window
@@ -93,14 +103,16 @@ Here, you can read a bunch about our sprint backlogs, and what we've been battli
 * background
 
 
-***
+
 **Doing**
 * server
 * player
 
-***
-**To do**
 
+**To do**
+* sound
+
+***
 ### 07/11-21
 **Done**
 * window
@@ -111,12 +123,13 @@ Here, you can read a bunch about our sprint backlogs, and what we've been battli
 * server
 * player
 
-***
+
 **Doing**
 
-***
-**To do**
 
+**To do**
+* sound
+***
 
 
 ## Detailed process description
